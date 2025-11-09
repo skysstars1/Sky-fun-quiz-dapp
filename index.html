@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sky Fun Quiz dApp</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <img src="logo.png" alt="Sky Fun Quiz Logo" class="logo" />
+    <h1>Sky Fun Quiz dApp</h1>
+    <p class="desc">Terhubung ke blockchain Somnia dan ubah ucapan langsung dari smart contract.</p>
+
+    <div class="card">
+      <button onclick="connectWallet()">🔗 Hubungkan Dompet</button>
+      <button onclick="showGreeting()">📜 Lihat Ucapan</button>
+      <button onclick="setNewGreeting()">✏️ Ubah Ucapan</button>
+
+      <p id="greeting-text">Belum ada ucapan...</p>
+    </div>
+
+    <footer>© 2025 Sky Fun Quiz</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
